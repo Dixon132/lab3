@@ -1,0 +1,506 @@
+[
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.9989,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.9056,
+  "ejes": 2,
+  "ejes_detectados_raw": 1,
+  "llantas_visibles": 1,
+  "vista": "lateral",
+  "pasajeros": 0,
+  "latencia_ms": 659.9,
+  "desglose_ms": {
+   "m1_placa_ocr": 494.8,
+   "m2_segmentacion": 119.6,
+   "m3_keypoints": 11.2,
+   "m4_pasajeros": 10.5
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.5995,
+    "confianza_ocr": 0.9989,
+    "box": [
+     933,
+     718,
+     1003,
+     768
+    ]
+   }
+  ],
+  "archivo": "minibus_00.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.0,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 370.7,
+  "desglose_ms": {
+   "m1_placa_ocr": 185.1,
+   "m2_segmentacion": 94.7,
+   "m3_keypoints": 12.6,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [],
+  "archivo": "minibus_02.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.8085,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.8711,
+  "ejes": 2,
+  "ejes_detectados_raw": 1,
+  "llantas_visibles": 1,
+  "vista": "lateral",
+  "pasajeros": 0,
+  "latencia_ms": 500.3,
+  "desglose_ms": {
+   "m1_placa_ocr": 188.4,
+   "m2_segmentacion": 100.3,
+   "m3_keypoints": 91.6,
+   "m4_pasajeros": 13.2
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.8766,
+    "confianza_ocr": 0.8085,
+    "box": [
+     113,
+     648,
+     185,
+     717
+    ]
+   }
+  ],
+  "archivo": "minibus_04.jpg"
+ },
+ {
+  "placa": "YK4553",
+  "placa_cruda": "YK4553",
+  "confianza": 0.9881,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.6755,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_llantas",
+  "pasajeros": 0,
+  "latencia_ms": 407.7,
+  "desglose_ms": {
+   "m1_placa_ocr": 200.9,
+   "m2_segmentacion": 93.7,
+   "m3_keypoints": 12.3,
+   "m4_pasajeros": 90.7
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "YK4553",
+    "placa_cruda": "YK4553",
+    "formato_bolivia": false,
+    "confianza_det": 0.8974,
+    "confianza_ocr": 0.9881,
+    "box": [
+     333,
+     727,
+     486,
+     828
+    ]
+   }
+  ],
+  "archivo": "minibus_05.jpg"
+ },
+ {
+  "placa": "BGH070",
+  "placa_cruda": "BGH070",
+  "confianza": 0.9921,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.6377,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_llantas",
+  "pasajeros": 0,
+  "latencia_ms": 532.8,
+  "desglose_ms": {
+   "m1_placa_ocr": 297.1,
+   "m2_segmentacion": 97.5,
+   "m3_keypoints": 94.5,
+   "m4_pasajeros": 37.6
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "BGH070",
+    "placa_cruda": "BGH070",
+    "formato_bolivia": false,
+    "confianza_det": 0.8501,
+    "confianza_ocr": 0.9921,
+    "box": [
+     807,
+     541,
+     906,
+     580
+    ]
+   }
+  ],
+  "archivo": "minibus_07.jpg"
+ },
+ {
+  "placa": "BGH070",
+  "placa_cruda": "BGH070",
+  "confianza": 0.9988,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.8643,
+  "ejes": 3,
+  "ejes_detectados_raw": 3,
+  "llantas_visibles": 3,
+  "vista": "lateral",
+  "pasajeros": 0,
+  "latencia_ms": 361.6,
+  "desglose_ms": {
+   "m1_placa_ocr": 61.6,
+   "m2_segmentacion": 93.4,
+   "m3_keypoints": 95.0,
+   "m4_pasajeros": 90.2
+  },
+  "vehiculos_detectados": 2,
+  "placas_detectadas": [
+   {
+    "placa": "BGH070",
+    "placa_cruda": "BGH070",
+    "formato_bolivia": false,
+    "confianza_det": 0.8667,
+    "confianza_ocr": 0.9988,
+    "box": [
+     263,
+     445,
+     354,
+     485
+    ]
+   }
+  ],
+  "archivo": "minibus_08.jpg"
+ },
+ {
+  "placa": "BGH070",
+  "placa_cruda": "BGH070",
+  "confianza": 0.9969,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.7402,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_llantas",
+  "pasajeros": 0,
+  "latencia_ms": 406.1,
+  "desglose_ms": {
+   "m1_placa_ocr": 58.4,
+   "m2_segmentacion": 298.1,
+   "m3_keypoints": 14.2,
+   "m4_pasajeros": 29.9
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "BGH070",
+    "placa_cruda": "BGH070",
+    "formato_bolivia": false,
+    "confianza_det": 0.8626,
+    "confianza_ocr": 0.9969,
+    "box": [
+     1080,
+     500,
+     1152,
+     546
+    ]
+   }
+  ],
+  "archivo": "minibus_09.jpg"
+ },
+ {
+  "placa": "DBG8777",
+  "placa_cruda": "DBG8777",
+  "confianza": 0.9999,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.4627,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_llantas",
+  "pasajeros": 0,
+  "latencia_ms": 341.1,
+  "desglose_ms": {
+   "m1_placa_ocr": 126.4,
+   "m2_segmentacion": 96.6,
+   "m3_keypoints": 12.9,
+   "m4_pasajeros": 94.9
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "DBG8777",
+    "placa_cruda": "DBG8777",
+    "formato_bolivia": false,
+    "confianza_det": 0.8882,
+    "confianza_ocr": 0.9999,
+    "box": [
+     301,
+     634,
+     440,
+     722
+    ]
+   }
+  ],
+  "archivo": "minibus_10.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.9445,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.393,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_llantas",
+  "pasajeros": 0,
+  "latencia_ms": 398.6,
+  "desglose_ms": {
+   "m1_placa_ocr": 116.5,
+   "m2_segmentacion": 92.2,
+   "m3_keypoints": 90.1,
+   "m4_pasajeros": 12.1
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.8265,
+    "confianza_ocr": 0.9445,
+    "box": [
+     1109,
+     479,
+     1162,
+     533
+    ]
+   }
+  ],
+  "archivo": "minibus_13.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.8103,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.4199,
+  "ejes": 2,
+  "ejes_detectados_raw": 1,
+  "llantas_visibles": 1,
+  "vista": "lateral",
+  "pasajeros": 0,
+  "latencia_ms": 371.2,
+  "desglose_ms": {
+   "m1_placa_ocr": 149.3,
+   "m2_segmentacion": 98.3,
+   "m3_keypoints": 13.5,
+   "m4_pasajeros": 89.7
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.8697,
+    "confianza_ocr": 0.8103,
+    "box": [
+     1012,
+     499,
+     1088,
+     561
+    ]
+   }
+  ],
+  "archivo": "minibus_15.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.9997,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.323,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_llantas",
+  "pasajeros": 0,
+  "latencia_ms": 607.7,
+  "desglose_ms": {
+   "m1_placa_ocr": 394.9,
+   "m2_segmentacion": 102.8,
+   "m3_keypoints": 90.4,
+   "m4_pasajeros": 11.6
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.8956,
+    "confianza_ocr": 0.9997,
+    "box": [
+     235,
+     662,
+     338,
+     721
+    ]
+   }
+  ],
+  "archivo": "minibus_16.jpg"
+ },
+ {
+  "placa": "NV350",
+  "placa_cruda": "NV350",
+  "confianza": 0.9459,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 241.6,
+  "desglose_ms": {
+   "m1_placa_ocr": 54.5,
+   "m2_segmentacion": 89.6,
+   "m3_keypoints": 92.4,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [
+   {
+    "placa": "NV350",
+    "placa_cruda": "NV350",
+    "formato_bolivia": false,
+    "confianza_det": 0.8646,
+    "confianza_ocr": 0.9459,
+    "box": [
+     908,
+     680,
+     1013,
+     765
+    ]
+   }
+  ],
+  "archivo": "minibus_19.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.954,
+  "formato_bolivia": false,
+  "categoria": "minibus",
+  "confianza_categoria": 0.7153,
+  "ejes": 2,
+  "ejes_detectados_raw": 2,
+  "llantas_visibles": 2,
+  "vista": "lateral",
+  "pasajeros": 0,
+  "latencia_ms": 365.7,
+  "desglose_ms": {
+   "m1_placa_ocr": 63.9,
+   "m2_segmentacion": 91.7,
+   "m3_keypoints": 95.5,
+   "m4_pasajeros": 94.5
+  },
+  "vehiculos_detectados": 1,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.8837,
+    "confianza_ocr": 0.954,
+    "box": [
+     158,
+     519,
+     262,
+     590
+    ]
+   }
+  ],
+  "archivo": "minibus_20.jpg"
+ },
+ {
+  "placa": "B5T5J0",
+  "placa_cruda": "B5T5J0",
+  "confianza": 0.9756,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 274.7,
+  "desglose_ms": {
+   "m1_placa_ocr": 161.7,
+   "m2_segmentacion": 13.4,
+   "m3_keypoints": 94.3,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [
+   {
+    "placa": "B5T5J0",
+    "placa_cruda": "B5T5J0",
+    "formato_bolivia": false,
+    "confianza_det": 0.8933,
+    "confianza_ocr": 0.9756,
+    "box": [
+     789,
+     584,
+     946,
+     655
+    ]
+   }
+  ],
+  "archivo": "minibus_22.jpg"
+ }
+]

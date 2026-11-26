@@ -1,0 +1,315 @@
+[
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.9107,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 457.9,
+  "desglose_ms": {
+   "m1_placa_ocr": 256.4,
+   "m2_segmentacion": 94.9,
+   "m3_keypoints": 95.8,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.3811,
+    "confianza_ocr": 0.9107,
+    "box": [
+     894,
+     547,
+     1062,
+     684
+    ]
+   }
+  ],
+  "archivo": "moto_00.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 1.0,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 304.0,
+  "desglose_ms": {
+   "m1_placa_ocr": 196.0,
+   "m2_segmentacion": 14.6,
+   "m3_keypoints": 89.3,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.8463,
+    "confianza_ocr": 1.0,
+    "box": [
+     465,
+     367,
+     609,
+     479
+    ]
+   },
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.4018,
+    "confianza_ocr": 0.98,
+    "box": [
+     375,
+     310,
+     513,
+     392
+    ]
+   }
+  ],
+  "archivo": "moto_01.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.9998,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 255.3,
+  "desglose_ms": {
+   "m1_placa_ocr": 143.3,
+   "m2_segmentacion": 13.5,
+   "m3_keypoints": 93.7,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.6496,
+    "confianza_ocr": 0.9998,
+    "box": [
+     96,
+     402,
+     163,
+     460
+    ]
+   }
+  ],
+  "archivo": "moto_02.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.0,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 278.7,
+  "desglose_ms": {
+   "m1_placa_ocr": 90.3,
+   "m2_segmentacion": 92.7,
+   "m3_keypoints": 91.6,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [],
+  "archivo": "moto_03.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.0,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 227.8,
+  "desglose_ms": {
+   "m1_placa_ocr": 110.4,
+   "m2_segmentacion": 94.6,
+   "m3_keypoints": 17.3,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [],
+  "archivo": "moto_04.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.0,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 234.6,
+  "desglose_ms": {
+   "m1_placa_ocr": 49.5,
+   "m2_segmentacion": 90.8,
+   "m3_keypoints": 11.0,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [],
+  "archivo": "moto_05.jpg"
+ },
+ {
+  "placa": "19BAA966",
+  "placa_cruda": "19BAA966",
+  "confianza": 0.3988,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 379.7,
+  "desglose_ms": {
+   "m1_placa_ocr": 183.9,
+   "m2_segmentacion": 95.1,
+   "m3_keypoints": 12.0,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [
+   {
+    "placa": "19BAA966",
+    "placa_cruda": "19BAA966",
+    "formato_bolivia": false,
+    "confianza_det": 0.7874,
+    "confianza_ocr": 0.3988,
+    "box": [
+     298,
+     371,
+     483,
+     508
+    ]
+   }
+  ],
+  "archivo": "moto_06.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.0,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 254.7,
+  "desglose_ms": {
+   "m1_placa_ocr": 141.1,
+   "m2_segmentacion": 95.3,
+   "m3_keypoints": 12.2,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [],
+  "archivo": "moto_10.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 0.0,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 239.8,
+  "desglose_ms": {
+   "m1_placa_ocr": 49.8,
+   "m2_segmentacion": 95.2,
+   "m3_keypoints": 11.3,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [],
+  "archivo": "moto_12.jpg"
+ },
+ {
+  "placa": "",
+  "placa_cruda": "",
+  "confianza": 1.0,
+  "formato_bolivia": false,
+  "categoria": "auto",
+  "confianza_categoria": 0.0,
+  "ejes": 2,
+  "ejes_detectados_raw": null,
+  "llantas_visibles": 0,
+  "vista": "sin_vehiculo",
+  "pasajeros": 0,
+  "latencia_ms": 237.5,
+  "desglose_ms": {
+   "m1_placa_ocr": 127.4,
+   "m2_segmentacion": 13.2,
+   "m3_keypoints": 90.1,
+   "m4_pasajeros": 0.0
+  },
+  "vehiculos_detectados": 0,
+  "placas_detectadas": [
+   {
+    "placa": "",
+    "placa_cruda": "",
+    "formato_bolivia": false,
+    "confianza_det": 0.6834,
+    "confianza_ocr": 1.0,
+    "box": [
+     373,
+     459,
+     531,
+     562
+    ]
+   }
+  ],
+  "archivo": "moto_13.jpg"
+ }
+]

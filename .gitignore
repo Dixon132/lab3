@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Environment & Secrets (PROHIBIDO subir al repositorio)
+.env
+.env.local
+.env.production
+*.pem
+*.key
+google-services.json
+client_secret*.json
+
+# Model weights & datasets (pesados)
+*.pt
+*.pth
+*.onnx
+datasets/
+runs/
+weights/
+
+# Node / Frontend
+node_modules/
+dist/
+.vercel/
+
+# Flutter / Mobile
+movil/build/
+movil/.dart_tool/
+movil/.packages
+movil/*.iml
+movil/android/.gradle/
+movil/android/local.properties
+*.apk
+*.aab
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datos de entrenamiento/prueba (pesados, van a Drive)
+entrenamiento/*.zip
+entregable_drive/
+imagenes_prueba_personas/
